@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="La Bella Cucina – Authentic Italian fine dining in the heart of the city. Reserve a table, explore our menu, and experience the taste of Italy." />
+  <title>La Bella Cucina | Authentic Italian Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">🍷</span>
+        <span class="logo-text">La Bella Cucina</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#specials" class="nav-link">Specials</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reservation" class="nav-link nav-cta">Reserve</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- FLOATING ACTION BUTTONS -->
+  <div class="fab-container" id="fabContainer">
+    <a href="tel:8333990075" class="fab fab-call" id="fabCall" aria-label="Call Us">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      <span class="fab-tooltip">Call Us</span>
+    </a>
+    <a href="https://wa.me/918333990075?text=Hi%20La%20Bella%20Cucina!%20I'd%20like%20to%20make%20a%20reservation." target="_blank" rel="noopener noreferrer" class="fab fab-whatsapp" id="fabWhatsApp" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span class="fab-tooltip">WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content fade-in">
+      <p class="hero-subtitle">Est. 1987 · Rome, Italy</p>
+      <h1 class="hero-title">A Taste of <em>Authentic</em><br>Italian Tradition</h1>
+      <p class="hero-desc">Where every dish tells a story, every sip carries a memory,<br>and every evening becomes an unforgettable experience.</p>
+      <div class="hero-btns">
+        <a href="#reservation" class="btn btn-primary">Reserve a Table</a>
+        <a href="#menu" class="btn btn-outline">View Menu</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image fade-in">
+          <img src="images/about_chef.png" alt="Head Chef Marco Rossi" loading="lazy" />
+          <div class="about-badge">
+            <span class="badge-num">35+</span>
+            <span class="badge-text">Years of<br>Excellence</span>
+          </div>
+        </div>
+        <div class="about-content fade-in">
+          <p class="section-label">Our Story</p>
+          <h2 class="section-title">Crafted with Passion,<br>Served with Soul</h2>
+          <p class="about-text">Founded in 1987 by Chef Marco Rossi in the cobblestone alleys of Rome, La Bella Cucina was born from a single dream — to share the warmth of a true Italian family table with the world.</p>
+          <p class="about-text">Every recipe is a chapter of our family's history, passed down through three generations. We source only the finest seasonal ingredients — from San Marzano tomatoes to Parmigiano Reggiano aged 36 months — to ensure every bite transports you straight to Italy.</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num">120+</span>
+              <span class="stat-label">Menu Items</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">50k+</span>
+              <span class="stat-label">Happy Guests</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">5★</span>
+              <span class="stat-label">Michelin Rating</span>
+            </div>
+          </div>
+          <a href="#reservation" class="btn btn-primary">Book Your Experience</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section section" id="menu">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Our Menu</p>
+        <h2 class="section-title">Culinary Masterpieces</h2>
+        <p class="section-desc">Each dish is a work of art, prepared fresh daily with the finest ingredients.</p>
+      </div>
+      <div class="menu-tabs fade-in">
+        <button class="tab-btn active" data-tab="starters" id="tab-starters">Starters</button>
+        <button class="tab-btn" data-tab="mains" id="tab-mains">Mains</button>
+        <button class="tab-btn" data-tab="desserts" id="tab-desserts">Desserts</button>
+        <button class="tab-btn" data-tab="drinks" id="tab-drinks">Drinks</button>
+      </div>
+      <div class="menu-panels">
+
+        <div class="menu-panel active" id="panel-starters">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Bruschetta al Pomodoro</h3><span class="menu-price">$14</span></div>
+              <p>Toasted sourdough with heirloom tomatoes, fresh basil, aged balsamic glaze & extra virgin olive oil.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Burrata & Prosciutto</h3><span class="menu-price">$22</span></div>
+              <p>Creamy Pugliese burrata, 24-month Prosciutto di Parma, figs, honey & peppery rocket.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Zuppa di Pesce</h3><span class="menu-price">$24</span></div>
+              <p>Traditional Italian seafood soup with clams, mussels, shrimp & calamari in a rich tomato broth.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Carpaccio di Manzo</h3><span class="menu-price">$26</span></div>
+              <p>Paper-thin Wagyu beef, capers, shaved Parmigiano, lemon dressing & microgreens.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Arancini al Tartufo</h3><span class="menu-price">$18</span></div>
+              <p>Crispy saffron risotto balls filled with black truffle & mozzarella, served with truffle aioli.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Calamari Fritti</h3><span class="menu-price">$19</span></div>
+              <p>Golden fried baby calamari with lemon zest, sea salt & house-made marinara sauce.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="panel-mains">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Tagliatelle al Ragù</h3><span class="menu-price">$32</span></div>
+              <p>Hand-rolled egg tagliatelle with slow-cooked Bolognese ragù, aged Parmigiano & fresh herbs.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Risotto ai Funghi Porcini</h3><span class="menu-price">$34</span></div>
+              <p>Carnaroli rice with dried porcini, wild mushrooms, white wine, mascarpone & aged Parmigiano.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Branzino al Forno</h3><span class="menu-price">$42</span></div>
+              <p>Whole roasted Mediterranean sea bass with lemon, capers, olives & oven-roasted cherry tomatoes.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Osso Buco alla Milanese</h3><span class="menu-price">$48</span></div>
+              <p>Braised veal shank with gremolata, served on a bed of traditional saffron risotto Milanese.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Pizza Margherita DOC</h3><span class="menu-price">$28</span></div>
+              <p>Wood-fired with San Marzano DOP tomatoes, buffalo mozzarella, fresh basil & Sicilian olive oil.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Bistecca alla Fiorentina</h3><span class="menu-price">$68</span></div>
+              <p>Premium T-bone steak grilled over oak wood, rosemary, garlic butter & Tuscan olive oil.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="panel-desserts">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Tiramisù Classico</h3><span class="menu-price">$14</span></div>
+              <p>Our legendary recipe — espresso-soaked Savoiardi, mascarpone cream & Valrhona cocoa.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Panna Cotta al Lampone</h3><span class="menu-price">$12</span></div>
+              <p>Silky vanilla panna cotta with fresh raspberry coulis & candied rose petals.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Cannolo Siciliano</h3><span class="menu-price">$13</span></div>
+              <p>Hand-fried pastry shells filled with sweet ricotta, pistachio & dark chocolate chips.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Gelato Artigianale</h3><span class="menu-price">$10</span></div>
+              <p>Three scoops of house-made gelato: choose from stracciatella, pistachio, or limone.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Torta al Cioccolato</h3><span class="menu-price">$16</span></div>
+              <p>Warm dark chocolate fondant with hazelnut heart, vanilla gelato & gold leaf.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Zabaglione al Marsala</h3><span class="menu-price">$15</span></div>
+              <p>Classic Sicilian custard whipped with Marsala wine, served warm with biscotti.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="panel-drinks">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Barolo DOCG 2018</h3><span class="menu-price">$18/glass</span></div>
+              <p>The "King of Italian wines" — Nebbiolo from Piedmont, rich with cherry, leather & spice.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Aperol Spritz</h3><span class="menu-price">$14</span></div>
+              <p>Aperol, Prosecco, splash of soda & a slice of fresh orange. The Italian aperitivo.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Negroni Sbagliato</h3><span class="menu-price">$15</span></div>
+              <p>Campari, sweet vermouth & Prosecco instead of gin — effervescent and bitter-sweet.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Espresso Romano</h3><span class="menu-price">$6</span></div>
+              <p>Double-shot Italian espresso served with a twist of lemon on the side.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>San Pellegrino</h3><span class="menu-price">$5</span></div>
+              <p>Naturally sparkling Italian mineral water, imported from Bergamo, Lombardy.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header"><h3>Limoncello di Sorrento</h3><span class="menu-price">$12</span></div>
+              <p>House-made traditional liqueur from Sorrento lemons — the perfect digestivo.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIALS -->
+  <section class="specials section" id="specials">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Chef's Table</p>
+        <h2 class="section-title">Today's Specials</h2>
+        <p class="section-desc">Handpicked by Chef Marco — available for tonight only.</p>
+      </div>
+      <div class="specials-grid fade-in">
+        <div class="special-card">
+          <div class="special-img-wrap">
+            <img src="images/special_risotto.png" alt="Black Truffle Risotto" loading="lazy" />
+            <span class="special-badge">Chef's Pick</span>
+          </div>
+          <div class="special-body">
+            <h3>Black Truffle Risotto</h3>
+            <p>Carnaroli rice with shaved Périgord black truffle, mascarpone & aged 40-month Parmigiano.</p>
+            <div class="special-footer">
+              <span class="special-price">$58</span>
+              <a href="#reservation" class="btn-sm">Reserve</a>
+            </div>
+          </div>
+        </div>
+        <div class="special-card featured">
+          <div class="special-img-wrap">
+            <img src="images/special_ossobuco.png" alt="Osso Buco alla Milanese" loading="lazy" />
+            <span class="special-badge">Tonight Only</span>
+          </div>
+          <div class="special-body">
+            <h3>Osso Buco alla Milanese</h3>
+            <p>Slow-braised veal shank with classic gremolata on a bed of golden saffron risotto Milanese.</p>
+            <div class="special-footer">
+              <span class="special-price">$72</span>
+              <a href="#reservation" class="btn-sm">Reserve</a>
+            </div>
+          </div>
+        </div>
+        <div class="special-card">
+          <div class="special-img-wrap">
+            <img src="images/special_tiramisu.png" alt="Signature Tiramisù" loading="lazy" />
+            <span class="special-badge">Fan Favorite</span>
+          </div>
+          <div class="special-body">
+            <h3>Signature Tiramisù</h3>
+            <p>Chef Marco's legendary recipe — 36-hour set mascarpone, Valrhona cocoa, aged Marsala.</p>
+            <div class="special-footer">
+              <span class="special-price">$22</span>
+              <a href="#reservation" class="btn-sm">Reserve</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section class="reservation section" id="reservation">
+    <div class="container">
+      <div class="reservation-grid">
+        <div class="reservation-info fade-in">
+          <p class="section-label">Book a Table</p>
+          <h2 class="section-title">Reserve Your<br>Evening</h2>
+          <p class="reservation-desc">Join us for an unforgettable dining experience. We recommend booking at least 48 hours in advance for weekend evenings.</p>
+          <div class="reservation-details">
+            <div class="res-detail">
+              <span class="res-icon">📍</span>
+              <div>
+                <strong>Address</strong>
+                <p>14 Via Condotti, Rome, Italy 00187</p>
+              </div>
+            </div>
+            <a href="tel:8333990075" class="res-detail res-detail-link">
+              <span class="res-icon">📞</span>
+              <div>
+                <strong>Call Us</strong>
+                <p>8333990075</p>
+              </div>
+            </a>
+            <a href="https://wa.me/918333990075?text=Hi%20La%20Bella%20Cucina!%20I'd%20like%20to%20make%20a%20reservation." target="_blank" rel="noopener noreferrer" class="res-detail res-detail-link">
+              <span class="res-icon">💬</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <p>Message us directly</p>
+              </div>
+            </a>
+            <a href="mailto:hello@labellacucina.it" class="res-detail res-detail-link">
+              <span class="res-icon">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <p>hello@labellacucina.it</p>
+              </div>
+            </a>
+            <div class="res-detail">
+              <span class="res-icon">🕐</span>
+              <div>
+                <strong>Hours</strong>
+                <p>Mon–Thu: 12pm–10pm<br>Fri–Sun: 12pm–11:30pm</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reservation-form-wrap fade-in">
+          <form class="reservation-form" id="reservationForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-name">Full Name</label>
+                <input type="text" id="res-name" name="name" placeholder="John Rossi" required />
+              </div>
+              <div class="form-group">
+                <label for="res-email">Email Address</label>
+                <input type="email" id="res-email" name="email" placeholder="john@email.com" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-phone">Phone Number</label>
+                <input type="tel" id="res-phone" name="phone" placeholder="+1 234 567 890" required />
+              </div>
+              <div class="form-group">
+                <label for="res-guests">Number of Guests</label>
+                <select id="res-guests" name="guests" required>
+                  <option value="" disabled selected>Select guests</option>
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5 Guests</option>
+                  <option>6+ Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-date">Preferred Date</label>
+                <input type="date" id="res-date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="res-time">Preferred Time</label>
+                <select id="res-time" name="time" required>
+                  <option value="" disabled selected>Select time</option>
+                  <option>12:00 PM</option>
+                  <option>1:00 PM</option>
+                  <option>2:00 PM</option>
+                  <option>6:00 PM</option>
+                  <option>7:00 PM</option>
+                  <option>8:00 PM</option>
+                  <option>9:00 PM</option>
+                  <option>10:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="res-notes">Special Requests (optional)</label>
+              <textarea id="res-notes" name="notes" rows="3" placeholder="Allergies, anniversaries, dietary needs..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Submit Reservation Request</button>
+            <div class="form-success" id="formSuccess">
+              <span>⏳</span>
+              <div>
+                <strong>Reservation Received!</strong>
+                <p>We are processing your request. Please wait a moment...</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Guest Reviews</p>
+        <h2 class="section-title">What Our Guests Say</h2>
+      </div>
+      <div class="testimonial-carousel fade-in">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"The Osso Buco was transcendent — falling off the bone, perfectly seasoned. The ambiance brought me straight back to my honeymoon in Milan. La Bella Cucina is simply the best Italian restaurant outside of Italy."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div>
+                <strong>Sarah Mitchell</strong>
+                <span>Food Critic, The Daily Gourmet</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"We celebrated our anniversary here and it was absolutely magical. Chef Marco personally came to our table, the service was impeccable, and the truffle risotto was the most indulgent thing I've ever tasted."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">J</div>
+              <div>
+                <strong>James & Emma Harlow</strong>
+                <span>Anniversary Dinner, May 2025</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"As someone who grew up in Naples, finding authentic Italian food abroad is nearly impossible. La Bella Cucina is a true exception — the handmade pasta, the wood-fired pizza, the tiramisù. Perfetto!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">A</div>
+              <div>
+                <strong>Antonio Ferrara</strong>
+                <span>Verified Guest, Naples native</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="prevBtn" aria-label="Previous review">&#8592;</button>
+          <div class="carousel-dots" id="carouselDots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+          </div>
+          <button class="carousel-btn" id="nextBtn" aria-label="Next review">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Our World</p>
+        <h2 class="section-title">A Visual Journey</h2>
+        <p class="section-desc">From our kitchen to your table — moments worth savoring.</p>
+      </div>
+      <div class="gallery-masonry fade-in">
+        <div class="gallery-item tall">
+          <img src="images/gallery_interior.png" alt="Restaurant Interior" loading="lazy" />
+          <div class="gallery-overlay"><span>Our Dining Room</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery_pasta.png" alt="Handmade Pasta" loading="lazy" />
+          <div class="gallery-overlay"><span>Handmade Pasta</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery_wine.png" alt="Wine Cellar" loading="lazy" />
+          <div class="gallery-overlay"><span>Our Wine Cellar</span></div>
+        </div>
+        <div class="gallery-item tall">
+          <img src="images/gallery_pizza.png" alt="Wood-fired Pizza" loading="lazy" />
+          <div class="gallery-overlay"><span>Wood-fired Pizza</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery_antipasto.png" alt="Antipasto Platter" loading="lazy" />
+          <div class="gallery-overlay"><span>Antipasto</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery_espresso.png" alt="Italian Espresso" loading="lazy" />
+          <div class="gallery-overlay"><span>Italian Espresso</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOGLE MAP -->
+  <section class="map-section" id="location">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Find Us</p>
+        <h2 class="section-title">Visit La Bella Cucina</h2>
+        <p class="section-desc">Located on the iconic Via Condotti, in the heart of Rome's historic center.</p>
+      </div>
+    </div>
+    <div class="map-wrap fade-in">
+      <iframe
+        id="googleMap"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2969.663265839048!2d12.478551315445!3d41.90558897921842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f6053b57a4b41%3A0x9cd61f33ef2a3e16!2sVia%20dei%20Condotti%2C%20Roma%20RM%2C%20Italy!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+        width="100%"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="La Bella Cucina Location on Google Maps">
+      </iframe>
+      <div class="map-overlay-info">
+        <div class="map-card">
+          <h3>🍷 La Bella Cucina</h3>
+          <p>14 Via Condotti, Rome 00187</p>
+          <div class="map-card-actions">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Via+dei+Condotti+14+Rome+Italy" target="_blank" rel="noopener noreferrer" class="btn-sm">Get Directions</a>
+            <a href="tel:8333990075" class="btn-sm">Call Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-icon">🍷</span>
+            <span class="logo-text">La Bella Cucina</span>
+          </a>
+          <p class="footer-tagline">Authentic Italian fine dining since 1987. Crafted with love, served with passion.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Instagram">in</a>
+            <a href="#" class="social-link" aria-label="Twitter">tw</a>
+            <a href="#" class="social-link" aria-label="TripAdvisor">ta</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#specials">Chef's Specials</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservation">Reservations</a></li>
+            <li><a href="#location">Location</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <ul class="hours-list">
+            <li><span>Monday – Thursday</span><span>12pm – 10pm</span></li>
+            <li><span>Friday</span><span>12pm – 11:30pm</span></li>
+            <li><span>Saturday</span><span>11am – 11:30pm</span></li>
+            <li><span>Sunday</span><span>11am – 10pm</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="contact-list">
+            <li>📍 14 Via Condotti, Rome 00187</li>
+            <li><a href="tel:8333990075">📞 8333990075</a></li>
+            <li><a href="https://wa.me/918333990075" target="_blank" rel="noopener noreferrer">💬 WhatsApp Us</a></li>
+            <li><a href="mailto:hello@labellacucina.it">✉️ hello@labellacucina.it</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 La Bella Cucina. All rights reserved. Made with ❤️ in Rome.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
